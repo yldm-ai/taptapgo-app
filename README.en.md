@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-TapTapGo-2563eb?style=flat-square)](https://taptapgo.yldm.ai) [![Web app](https://img.shields.io/badge/Play-Web_App-16a34a?style=flat-square)](https://taptapgo.yldm.ai/app) [![Downloads](https://img.shields.io/badge/Download-Desktop_%26_Mobile-7c3aed?style=flat-square)](https://taptapgo.yldm.ai/download) [![Feedback](https://img.shields.io/badge/Feedback-Issues-ea580c?style=flat-square)](https://github.com/yldm-tech/taptapgo-app/issues/new/choose) [![Release notes](https://img.shields.io/badge/Updates-Release_Notes-0891b2?style=flat-square)](https://github.com/yldm-tech/taptapgo-app/releases) [![X](https://img.shields.io/badge/X-%40suzukaze__haduki-000000?logo=x&logoColor=white)](https://x.com/suzukaze_haduki) [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/houko)
 
-A typing adventure for kids, families and schools: a level map, more than 20 typing mini-games, vocabulary practice, standard tests and certificates. Practise English, Chinese pinyin, Japanese, Korean, French, German, Spanish, Russian and programming languages.
+For anyone who wants to really learn touch typing: adults, programmers and language learners, as well as kids, families and schools. It has a level map, more than 20 typing mini-games, vocabulary practice, standard tests and certificates. Practise English, Chinese pinyin, Japanese, Korean, French, German, Spanish, Russian and programming languages.
 
 [Website](https://taptapgo.yldm.ai) · [Play online](https://taptapgo.yldm.ai/app) · [Downloads](https://taptapgo.yldm.ai/download) · [Changelog](https://taptapgo.yldm.ai/changelog) · [Help](https://taptapgo.yldm.ai/help)
 
